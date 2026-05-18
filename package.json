@@ -1,0 +1,15 @@
+{
+  "name": "fb-comment-generator-gemini",
+  "version": "1.0.0",
+  "description": "AI Facebook Comment Generator using FREE Gemini API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
